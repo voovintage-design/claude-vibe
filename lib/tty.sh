@@ -162,7 +162,6 @@ ask_select() {
 
   # Only the selected value goes to stdout (captured by $(...))
   echo "${options[$selected]}"
-  return $selected
 }
 
 # Multi-select with checkboxes
